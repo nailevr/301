@@ -1,5 +1,5 @@
 // Local API configuration (Flask server)
-const LOCAL_API_PORT = window.localStorage.getItem('localApiPort') || '5000';
+const LOCAL_API_PORT = window.localStorage.getItem('localApiPort') || '8000';
 // Always use relative URL when served from Flask (same origin), fallback to absolute URL
 function getApiUrl() {
     const origin = window.location.origin;
